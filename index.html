@@ -1,6 +1,19 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="dark" data-scene="night">
 <head>
+  <meta name="description" content="Fanverse India – static Indian sports almanac with interactive maps, original crests, and festival themes. Explore IPL, ISL, HIL, PKL and more.">
+  <meta property="og:title" content="Fanverse India – Indian Sports Almanac">
+  <meta property="og:description" content="Explore Indian franchise sports leagues with original SVG crests, interactive India map, and festival themes. No third‑party logos.">
+  <meta property="og:image" content="./assets/og-image.png">
+  <meta property="og:url" content="https://yourdomain.example/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fanverse India – Indian Sports Almanac">
+  <meta name="twitter:description" content="Explore IPL, ISL, HIL, PKL with original SVG crests and interactive map.">
+  <meta name="twitter:image" content="./assets/og-image.png">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="preconnect" href="https://plausible.io" crossorigin>
+
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Fanverse India</title>
@@ -205,5 +218,13 @@
   <script src="./js/india-map.js"></script>
   <script src="./js/sport-pages.js"></script>
   <script src="./script.js"></script>
+  <script async defer data-domain="yourdomain.example" src="https://plausible.io/js/plausible.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function() {
+        navigator.serviceWorker.register('./sw.js');
+      });
+    }
+  </script>
 </body>
 </html>

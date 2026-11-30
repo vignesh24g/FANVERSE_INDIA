@@ -1,6 +1,19 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="dark" data-scene="night">
 <head>
+  <meta name="description" content="Fanverse India – Football page covering Indian Super League (ISL) teams, interactive map and original crests.">
+  <meta property="og:title" content="Fanverse India – Football">
+  <meta property="og:description" content="Explore ISL teams with original SVG crests and interactive India map.">
+  <meta property="og:image" content="./assets/og-image.png">
+  <meta property="og:url" content="https://yourdomain.example/football.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fanverse India – Football">
+  <meta name="twitter:description" content="ISL interactive almanac.">
+  <meta name="twitter:image" content="./assets/og-image.png">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="preconnect" href="https://plausible.io" crossorigin>
+
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Fanverse India — Football (ISL)</title>
@@ -97,6 +110,15 @@
   <script>
     window.initThemeEngine('football');
     window.renderSportSubpage('football');
+  </script>
+</body>
+  <script async defer data-domain="yourdomain.example" src="https://plausible.io/js/plausible.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function() {
+        navigator.serviceWorker.register('./sw.js');
+      });
+    }
   </script>
 </body>
 </html>
