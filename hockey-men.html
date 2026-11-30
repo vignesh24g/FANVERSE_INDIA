@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-scene="night">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fanverse India — Men’s Hockey India League</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="sky-backdrop" aria-hidden="true">
+    <div class="sky-gradient"></div>
+    <div class="stars-layer" id="starsLayer"></div>
+    <div class="ambient-particles" id="ambientParticles"></div>
+    <div class="heritage-frame"></div>
+    <div class="celestial-wrap" id="celestialWrap"><div class="celestial-aura"></div><div class="celestial-orb" id="celestialOrb"><div class="moon-craters"></div></div></div>
+    <div class="dynamic-top-layer" id="dynamicTopLayer"></div>
+    <div class="dynamic-art-layer" id="dynamicArtLayer"></div>
+    <div class="sport-watermark-layer" id="sportWatermarkLayer"></div>
+    <div class="dynamic-architecture-layer" id="dynamicArchLayer"></div>
+    <div class="dynamic-kolam-layer" id="dynamicKolamLayer"></div>
+  </div>
+
+  <header class="top-bar">
+    <div class="top-bar-left"><a class="back-home-link" href="./hockey.html">← Hockey</a><a class="my-teams-btn" href="./my-teams.html">★ My Teams <span class="my-teams-count" data-my-teams-count>0</span></a><a class="my-teams-btn" href="./my-city.html">📍 My City</a></div>
+    <a href="./index.html" class="brand-lockup" aria-label="Fanverse India">
+      <svg class="brand-lotus" viewBox="0 0 40 40" width="34" height="34" fill="none" aria-hidden="true">
+        <circle cx="20" cy="20" r="17" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 3" opacity="0.72" />
+        <path d="M20 6C23.5 12.5 23.5 19.5 20 26C16.5 19.5 16.5 12.5 20 6Z" fill="currentColor" opacity="0.92" />
+        <path d="M9 14C14.5 14.5 18.5 18 20 26C14 23.5 10.5 19.5 9 14Z" fill="currentColor" opacity="0.65" />
+        <path d="M31 14C25.5 14.5 21.5 18 20 26C26 23.5 29.5 19.5 31 14Z" fill="currentColor" opacity="0.65" />
+        <circle cx="20" cy="30" r="2.2" fill="currentColor" />
+      </svg>
+      <span class="brand-name">Fanverse India</span>
+    </a>
+    <div class="top-controls">
+      <label class="theme-switch" title="Dark / Light Mode">
+        <input type="checkbox" id="themeToggleSwitch" aria-label="Toggle dark or light mode" />
+        <span class="switch-track"><span class="switch-icon" aria-hidden="true">☀️</span><span class="switch-icon" aria-hidden="true">🌙</span><span class="switch-thumb"></span></span>
+      </label>
+      <div class="control-pill time-pill"><span class="live-clock" id="liveClock">--:--</span></div>
+      <button class="hamburger-btn" id="menuOpenBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="optionsDrawer"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main class="subpage-main" id="sportPageRoot"></main>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="options-drawer" id="optionsDrawer" hidden aria-label="Menu">
+    <div class="drawer-head">
+      <div><span class="drawer-eyebrow">Fanverse India</span><h2>Options</h2></div>
+      <button class="drawer-close" id="menuCloseBtn" type="button" aria-label="Close menu">&times;</button>
+    </div>
+    <div class="drawer-section">
+      <h3>Appearance</h3>
+      <div class="drawer-row">
+        <span>Dark / Light Mode</span>
+        <label class="theme-switch"><input type="checkbox" id="drawerThemeSwitch" aria-label="Toggle dark or light mode" /><span class="switch-track"><span class="switch-icon" aria-hidden="true">☀️</span><span class="switch-icon" aria-hidden="true">🌙</span><span class="switch-thumb"></span></span></label>
+      </div>
+      <div class="drawer-row" style="margin-top:12px">
+        <span>Background Art</span>
+        <button class="hour-btn" id="shuffleArtBtn" type="button" style="grid-column:auto;padding:7px 12px">Shuffle Heritage</button>
+      </div>
+    </div>
+    <div class="drawer-section">
+      <h3>Check Different Hours</h3>
+      <div class="hour-grid">
+        <button class="hour-btn active" data-hour-select="auto" type="button">Live Clock</button>
+        <button class="hour-btn" data-hour-select="5" type="button">05:00 AM</button>
+        <button class="hour-btn" data-hour-select="7" type="button">07:30 AM</button>
+        <button class="hour-btn" data-hour-select="13" type="button">01:00 PM</button>
+        <button class="hour-btn" data-hour-select="17" type="button">05:45 PM</button>
+        <button class="hour-btn" data-hour-select="20" type="button">08:30 PM</button>
+        <button class="hour-btn" data-hour-select="0" type="button">12:30 AM</button>
+      </div>
+    </div>
+    <div class="drawer-section">
+      <h3>Pages</h3>
+      <ul class="roadmap-list">
+        <li><a href="./index.html">Home</a><small>Open</small></li>
+        <li><a href="./my-teams.html">My Teams</a><small>Open</small></li>
+        <li><a href="./my-city.html">My City</a><small>Open</small></li>
+        <li><a href="./cricket.html">Cricket (IPL &amp; WPL)</a><small>Open</small></li>
+        <li><a href="./football.html">Football (ISL)</a><small>Open</small></li>
+        <li><a href="./hockey-men.html">Hockey (Men’s HIL)</a><small>Active</small></li>
+        <li><a href="./hockey-women.html">Hockey (Women’s HIL)</a><small>Open</small></li>
+        <li><a href="./kabaddi.html">Kabaddi (PKL)</a><small>Open</small></li>
+      </ul>
+    </div>
+  </aside>
+
+  <script src="./js/theme-engine.js"></script>
+  <script src="./js/india-map.js"></script>
+  <script src="./js/sport-pages.js"></script>
+  <script>
+    window.initThemeEngine('hockey');
+    window.renderSportSubpage('hockey-men');
+  </script>
+</body>
+</html>
